@@ -1,0 +1,19 @@
+name: color_analyzer
+description: A simple Android Color Trading Analyzer prototype
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  csv: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
